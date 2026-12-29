@@ -1,1 +1,126 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Play a fun interactive quiz and test your web development knowledge.">
+  <title>QuizNova | Test Your Knowledge</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#" aria-label="QuizNova home">
+      <span class="brand-icon">🧠</span>
+      <span>Quiz<span class="brand-highlight">Nova</span></span>
+    </a>
+
+    <div class="nav-tagline">Test <span>•</span> Learn <span>•</span> Grow</div>
+
+    <a class="nav-link" href="#about">About</a>
+  </header>
+
+  <main class="main-layout">
+    <aside class="side-intro">
+      <span class="eyebrow">YOUR DAILY CHALLENGE</span>
+      <h1>Learn something<br>new <span>every day.</span></h1>
+      <p>Challenge yourself, sharpen your skills, and celebrate every correct answer!</p>
+
+      <div class="mascot" aria-hidden="true">🚀</div>
+
+      <div class="mini-stats">
+        <div><strong>✨ Fun</strong><span>Learn by playing</span></div>
+        <div><strong>🏆 Progress</strong><span>Beat your score</span></div>
+      </div>
+    </aside>
+
+    <section class="quiz-card" aria-label="Online quiz">
+      <div class="card-top">
+        <div>
+          <span class="eyebrow">WELCOME TO QUIZNOVA</span>
+          <h2 id="screen-title">Ready to play?</h2>
+        </div>
+        <div class="brain-icon" aria-hidden="true">🎯</div>
+      </div>
+
+      <section id="start-screen" class="start-screen">
+        <div class="hero-emoji" aria-hidden="true">🧠✨</div>
+        <h3>Your next big brain moment starts here!</h3>
+        <p>Answer 8 fun questions about HTML, CSS, JavaScript, and web development.</p>
+
+        <div class="feature-list">
+          <div>⏱️ <span>20 seconds per question</span></div>
+          <div>🎯 <span>Instant answer feedback</span></div>
+          <div>🏆 <span>Your final score and result</span></div>
+        </div>
+
+        <button id="start-btn" class="primary-btn">Start Quiz <span>→</span></button>
+        <p class="small-note">No pressure. Just learn and have fun!</p>
+      </section>
+
+      <section id="quiz-screen" hidden>
+        <div class="quiz-meta">
+          <span id="question-count" class="pill">QUESTION 1 / 8</span>
+          <div class="timer" id="timer" aria-live="off">
+            <span>◷</span> <span id="time-left">20</span>s
+          </div>
+        </div>
+
+        <div
+          class="progress-track"
+          role="progressbar"
+          aria-label="Quiz progress"
+          aria-valuemin="0"
+          aria-valuemax="8"
+          aria-valuenow="0"
+          id="progress-track"
+        >
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <div class="question-area">
+          <span class="question-label">YOUR QUESTION</span>
+          <h3 id="question-text">Question appears here</h3>
+          <p class="question-hint">Choose the best answer below 👇</p>
+        </div>
+
+        <div id="answer-list" class="answer-list"></div>
+
+        <div id="feedback" class="feedback" role="status" aria-live="polite" hidden></div>
+
+        <div class="quiz-footer">
+          <span class="score-display">⭐ Score: <strong id="score">0</strong></span>
+          <button id="next-btn" class="primary-btn next-btn" hidden>
+            Next Question →
+          </button>
+        </div>
+      </section>
+
+      <section id="result-screen" class="result-screen" hidden>
+        <div id="result-emoji" class="result-emoji" aria-hidden="true">🏆</div>
+        <span class="eyebrow">QUIZ COMPLETED</span>
+        <h3 id="result-heading">Amazing work!</h3>
+        <p id="result-message">You did a great job.</p>
+
+        <div class="result-score-card">
+          <span>Your final score</span>
+          <div><strong id="final-score">0</strong><span> / 8</span></div>
+          <div class="result-track">
+            <div id="result-fill" class="result-fill"></div>
+          </div>
+          <p id="percentage">0% accuracy</p>
+        </div>
+
+        <button id="restart-btn" class="primary-btn">↻ Play Again</button>
+        <button id="home-btn" class="secondary-btn">Back to Home</button>
+      </section>
+    </section>
+  </main>
+
+  <footer id="about" class="page-footer">
+    <p>Made with 💜 using HTML, CSS & JavaScript</p>
+    <p>QuizNova © 2026 · Learn something new every day.</p>
+  </footer>
+</body>
+</html>
